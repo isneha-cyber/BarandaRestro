@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'HelveticaNeueBlack';
+  src: url('fonts/HelveticaNeueBlack.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SandeMore-Regular';
+  src: url('fonts/SandeMore-Regular.ttf') format('truetype');
+}
+
+h2,h1,h3 {
+    font-family: 'SandeMore-Regular';
+
+}
+
+p,a,span {
+    font-family: 'HelveticaNeueBlack';
+
+}
+.btn{
+  cursor: pointer;
+}

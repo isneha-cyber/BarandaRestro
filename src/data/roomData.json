@@ -1,0 +1,95 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "slug": "deluxe-rooms",
+      "name": "Deluxe Rooms",
+      "description": "Welcome to Baranda Restro & Events, where your stay begins with luxury and mountain tranquility. These Deluxe Rooms offer a serene escape with breathtaking alpine views, just moments away from our renowned dining and vibrant event spaces.",
+      "detailedDescription": "Baranda Restro & Events presents Deluxe Rooms designed for ultimate comfort after a day of dining or celebration. Each room features a king-size bed with premium linens and a private balcony framing panoramic mountain views—perfect for your morning coffee. The en-suite bathroom includes a rejuvenating rain shower with luxury toiletries. Thoughtful amenities like high-speed WiFi, a minibar, coffee maker, and a smart TV ensure your stay is as connected or relaxed as you wish. As our guest, enjoy exclusive priority booking for our restaurant and event venues.",
+      "images": [
+        "/images/rooms/deluxe/del-3.jpg",
+        "/images/rooms/deluxe/del-2.jpg",
+        "/images/rooms/deluxe/del-1.jpg",
+        "/images/rooms/deluxe/del-5.jpg",
+        "/images/rooms/deluxe/del-6.jpg",
+        "/images/rooms/deluxe/del-7.jpg",
+        "/images/rooms/deluxe/del-8.jpg",
+        "/images/rooms/deluxe/del-9.jpg",
+        "/images/rooms/deluxe/del-10.jpg",
+        "/images/rooms/deluxe/del-11.jpg"
+      ],
+      "amenities": [
+        "King-size bed",
+        "Private balcony",
+        "En-suite bathroom with rain shower",
+        "High-speed WiFi",
+        "Smart TV with streaming",
+        "Minibar",
+        "Coffee maker",
+        "Air conditioning",
+        "Safe deposit box",
+        "Daily housekeeping"
+      ],
+      "layout": "left"
+    },
+    {
+      "id": 2,
+      "slug": "executive-suite",
+      "name": "Executive Suite",
+      "description": "At Baranda Restro & Events, the Executive Suite is your private sanctuary. This spacious retreat blends indoor elegance with serene garden views, offering a peaceful haven just steps away from our culinary delights and dynamic event halls.",
+      "detailedDescription": "The Executive Suite at Baranda Restro & Events is designed for discerning guests who appreciate space and style. Featuring separate living and sleeping areas with floor-to-ceiling windows overlooking our lush courtyard, it's a seamless extension of our 'bring the outdoors in' philosophy. The marble bathroom boasts a deep soaking tub for relaxation. With a full kitchenette, dining area, and dedicated workspace, it's perfect for extended stays or business entertaining. Guests receive VIP access and personalized concierge service for reservations at our restaurant and events.",
+      "images": [
+        "/images/rooms/executive/exe-2.jpg",
+        "/images/rooms/executive/exe-3.jpg",
+        "/images/rooms/executive/exe-1.jpg",
+        "/images/rooms/executive/exe-4.jpg",
+        "/images/rooms/executive/exe-5.jpg",
+        "/images/rooms/executive/exe-6.jpg",
+        "/images/rooms/executive/exe-7.jpg",
+        "/images/rooms/executive/exe-8.jpg",
+        "/images/rooms/executive/exe-9.jpg",
+        "/images/rooms/executive/exe-10.jpg"
+      ],
+      "amenities": [
+        "Separate living area",
+        "Private terrace",
+        "Marble bathroom with soaking tub",
+        "Kitchenette",
+        "Dining area",
+        "Workspace",
+        "Two smart TVs",
+        "Premium sound system",
+        "Complimentary breakfast",
+        "Butler service on request"
+      ],
+      "layout": "right"
+    },
+    {
+      "id": 3,
+      "slug": "superior-suite",
+      "name": "Superior Suite",
+      "description": "Discover an intimate forest retreat at Baranda Restro & Events. The Superior Suite offers a secluded haven immersed in nature, designed for couples seeking a romantic escape, with our celebrated restaurant and event venues conveniently nearby.",
+      "detailedDescription": "Baranda Restro & Events invites you to the Superior Suite, a romantic hideaway where nature meets luxury. Designed for couples, it features a elegant four-poster bed, a cozy fireplace, and a spacious terrace that brings the forest to your doorstep—ideal for a private dining experience arranged by our chefs. The spacious bathroom includes a walk-in shower and double vanity. This suite is curated for reconnection, complete with a yoga mat and meditation cushion. As part of your experience, enjoy a complimentary wine arrival gift and personalized service for accessing all Baranda amenities.",
+      "images": [
+        "/images/rooms/superior/sup-1.jpg",
+        "/images/rooms/superior/sup-3.jpg",
+        "/images/rooms/superior/sup-2.jpg",
+        "/images/rooms/superior/sup-4.jpg",
+        "/images/rooms/superior/sup-5.jpg"
+      ],
+      "amenities": [
+        "Four-poster bed",
+        "Fireplace",
+        "Large terrace with forest views",
+        "Walk-in shower",
+        "Double vanity",
+        "Complimentary wine on arrival",
+        "Bathrobes and slippers",
+        "Evening turndown service",
+        "Yoga mat and meditation cushion",
+        "Private check-in/check-out"
+      ],
+      "layout": "left"
+    }
+  ]
+}
